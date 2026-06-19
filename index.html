@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="converter-card">
+        <h2>Конвертер валют</h2>
+        <div class="input-area">
+            <label for="somInput">Сумма в сомах (KGS) :</label>
+            <input type="number" id="somInput" placeholder="0.00" step="0.01" min="0">
+        </div>
+        <div id="currencyBlocks" class="currency-grid hidden">
+            <div class="currency-item">
+                <span class="currency-label">USD <small>доллар</small></span>
+                <span class="currency-value" id="usdValue">0.00</span>
+            </div>
+            <div class="currency-item">
+                <span class="currency-label">EUR <small>евро</small></span>
+                <span class="currency-value" id="eurValue">0.00</span>
+            </div>
+            <div class="currency-item">
+                <span class="currency-label">CNY <small>юань</small></span>
+                <span class="currency-value" id="cnyValue">0.00</span>
+            </div>
+            <div class="currency-item">
+                <span class="currency-label">KZT <small>тенге</small></span>
+                <span class="currency-value" id="kztValue">0.00</span>
+            </div>
+            <div class="currency-item">
+                <span class="currency-label">RUB <small>рубль</small></span>
+                <span class="currency-value" id="rubValue">0.00</span>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
